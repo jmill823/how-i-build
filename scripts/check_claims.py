@@ -11,6 +11,10 @@ Three checks over every Markdown file outside archive/:
 2. Numbers: every number must appear somewhere in proof-points.md or
    canonical-fields.md. A number that isn't there was invented.
 3. Links: every relative link must point at a file or folder that exists.
+
+Limits: only Markdown is scanned (the script holds the phrase list itself).
+The retired list is copied by hand from canonical-fields.md; when that
+block changes, update RETIRED here too.
 """
 import re, sys, pathlib
 
@@ -21,10 +25,10 @@ RETIRED = re.compile("|".join([
     r"freeze line", r"substrate", r"merge rule", r"223,000", r"223K",
     r"201,000", r"13 markets", r"13 US cities", r"14 markets", r"13 seasons",
     r"6,383", r"62\.8%", r"three founding commissioners", r"\$235K",
-    r"13 (?:bespoke )?scoring scripts", r"59/59", r"16/16",
+    r"13 (?:bespoke )?scoring scripts", r"13 scripts", r"59/59", r"16/16",
     r"hand-verified weekly", r"70% vs 30%", r"briefs to buyers",
     r"\bdelve\b", r"\blandscape\b", r"\bsynergy\b", r"\bleverage\b",
-    r"\brobust\b", r"\bstreamline\b", r"cutting-edge",
+    r"\brobust\b", r"\bstreamline\b", r"cutting[-]edge",
 ]), re.I)
 NUM = re.compile(r"\d[\d,]*(?:\.\d+)?")
 LINK = re.compile(r"\]\((?!https?://|mailto:|#)([^)#\s]+)")
@@ -39,7 +43,7 @@ def live_files():
 def canon_numbers(jso):
     text = ""
     for f in ("context-library/proof-points.md", "context-library/canonical-fields.md"):
-        text += (jso / f).read_text(encoding="utf-8")
+        text += (jso / f).read_text(encoding="utf-8") + "\n"
     return {n.replace(",", "") for n in NUM.findall(text)}
 
 def main():
@@ -49,7 +53,6 @@ def main():
     hits = 0
     for p in live_files():
         rel = p.relative_to(ROOT)
-        in_code = False
         for n, line in enumerate(p.read_text(encoding="utf-8").splitlines(), 1):
             m = RETIRED.search(line)
             if m:

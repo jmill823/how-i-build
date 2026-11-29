@@ -2,19 +2,19 @@
 
 **[playtilt.io](https://playtilt.io) · from Nov 2023 (started as Edge) · Founder / AI Product Lead**
 
-A web app for private-group sports pools: pick'em, survivor and golf formats, run by the person who already hosts the pool for their friends or office. Live for the 2026 NFL season.
+A web app for private-group sports pools, with NFL and golf formats, run by the person who already hosts the pool. Live for the 2026 NFL season.
 
 ## The problem
 
-Most private pools run on a spreadsheet and a group text. The host does the grading by hand every week, players can't see where they stand until the host posts it, and one bad formula settles the money wrong.
+Many private pools run on a spreadsheet and a group text. The host does the grading by hand every week, players can't see where they stand until the host posts it, and one bad formula settles the money wrong.
 
-## How it's used (2026 NFL season)
+## How it's used (2026 NFL season, as of Nov 27, 2026)
 
 - **4 hosts, 212 entries, about 200 weekly players.**
 - **93–99% of entries picked every week** for Weeks 1–10.
 - **Activity never dropped.** 1,800–2,400 pick saves every week for 11 weeks; 24,000+ since September.
 - **Phone-first.** 73% of page views come from phones (as of Nov 27, 2026).
-- **Players use the scenario tool when they're behind.** The What If tool had 1,554 views, half of them from players ranked 11th or lower.
+- **What If tool:** 1,554 views, half of them from players ranked 11th or lower.
 - **Moved a 755-entry survivor pool** off a host's spreadsheet mid-season in about a day; the counts matched exactly (Oct 15, 2026). Its entrants are not counted as Tilt users above.
 
 ## The AI model benchmark

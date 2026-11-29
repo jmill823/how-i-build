@@ -7,19 +7,19 @@ Every number on the other pages, with its date and where the proof lives. The pr
 | Claim | Number | As of | Receipt |
 |---|---|---|---|
 | Merged changes | 642 (Tilt 493, Deltascanner 149) | 2026-11-27 | GitHub pull request lists, both repos |
-| Commits | 5,199 (Tilt 4,505 since 2026-03-29, Deltascanner 694 since 2026-03-09) | 2026-11-27 | GitHub API |
-| Logged reviews of high-risk changes | 288 (Tilt 233, Deltascanner 55); at least 43 with a fail verdict | 2026-11-27 | `.orchestrator/high-br-log.md` in each repo |
+| Commits | 5,199 (Tilt 4,505 since 2026-03-29, 255 of the latest 300 with the agent co-author line; Deltascanner 694 since 2026-03-09, 510 with it) | 2026-11-27 | GitHub API |
+| Logged reviews of high-risk changes | 288 (Tilt 233, Deltascanner 55, 28 of those since Nov 15); at least 43 with a fail verdict | 2026-11-27 | `.orchestrator/high-br-log.md` in each repo |
 | Self-audit, same 8 measures | Deltascanner 11 of 32, Tilt 15 of 32 | 2026-11-16 | `docs/audits/` in each repo |
 
 ## Deltascanner
 
 | Claim | Number | As of | Receipt |
 |---|---|---|---|
-| Cities live | 34 (13 on Nov 16) | 2026-11-27 | `web/src/config/city-config.json` |
+| Cities live | 34, printed as 30+ (13 on Nov 16); 20 refreshed weekly | 2026-11-27 | `web/src/config/city-config.json` |
 | Parcels scored | 185,000+ (185,719) | 2026-11-27 | Same file, sum over live cities |
 | Delinquent tax tracked | $446.6M across 54,380 accounts (Dallas, Fort Worth, Cleveland) | 2026-11-23 | `web/public/data/site-stats/` |
 | Weekly pipelines | 7 | 2026-11-27 | `.github/workflows/*-loop.yml` |
-| Dead sales removed, Dallas | 3,340 of 7,220 tax-suit cases | 2026-11-23 | `data/dockets/dallaskilllist20261123.csv` |
+| Dead sales removed, Dallas | 3,340 of 7,220 tax-suit cases (2,815 not yet due, 229 paid, 166 deferral, 68 payment agreement, 55 bankruptcy, 7 cancelled) | 2026-11-23 | `data/dockets/dallaskilllist20261123.csv` |
 | Reviewer catch, date rule | 705,798 of 821,953 accounts (86%) would have been marked delinquent | Nov 2026 | Review log, row DS-4a |
 | Clean-machine reproduction | 11,083 records, 42 columns, 0 score differences; planted fault caught | 2026-11-18 | Review log, row DS-3 |
 | Opaque owner IDs | 15,610 individual-owner rows | Nov 2026 | Review log, row DS-11 |
@@ -50,12 +50,11 @@ Every number on the other pages, with its date and where the proof lives. The pr
 | Golf engines | 3 formats merged; no live golf pool yet | 2026-11-25 | Pull requests #470, #476, #485 |
 | Paying customers | none on record; free by decision | | |
 
-## Fantasy-football pricing model (2026, stopped)
+## Fantasy-football pricing model (2026)
 
 | Claim | Number | As of | Receipt |
 |---|---|---|---|
 | Pass bar held | Test frozen by hash, run 16 minutes later: +0.997 against +1.5, 3 of 4 conditions; marked FAIL | 2026-06-27 | `ffl-season` `backtest/prereg-trigger3-inseason.sha256`, `backtest/out/trig3_verdict.md` |
-| Idea stopped | The draft engine classified 0 of 252 players once hand-tuned inputs were removed | 2026 | `ffl-season` `backtest/out/VERDICT.md` |
 
 ## Deepblocks (2018–2023)
 

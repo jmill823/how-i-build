@@ -10,7 +10,7 @@ Public records say a lot about which properties are in trouble, but they are sca
 
 ## What it does now
 
-- **Covers 34 cities** and scores 185,000+ parcels (Nov 27, 2026). The count moves weekly.
+- **Covers 30+ cities** (34 on Nov 27, 2026, up from 13 on Nov 16) and scores 185,000+ parcels. Both counts move weekly.
 - **Tracks $446.6M in delinquent tax** across 54,380 accounts in Dallas, Fort Worth and Cleveland (Nov 23, 2026).
 - **Removes the sales that won't happen.** In the week of Nov 23, 2026, the Dallas list removed 3,340 of 7,220 tax-suit cases: 2,815 not yet due, 229 paid, 166 under a deferral, 68 on a payment agreement, 55 in bankruptcy, 7 cancelled.
 - **Opens its data to AI tools** through an MCP server with 5 tools, tiered keys and rate limits (Nov 18, 2026).
@@ -18,10 +18,10 @@ Public records say a lot about which properties are in trouble, but they are sca
 
 ## How it was built
 
-- **Seven scheduled pipelines** pull, score, check and submit their own work each week, replacing by-hand refreshes. Live cities went from 13 to 34 between Nov 16 and Nov 27, 2026.
-- **149 merged changes and 694 commits** since the repo started on Mar 9, 2026; 510 of those commits carry the agent co-author line.
-- **55 high-risk changes reviewed** by a second agent and logged, 28 of them since Nov 15, 2026.
-- **I audited my own product** on Nov 16, 2026 and scored it 11 of 32 across 8 measures. The audit found that 9 of 13 human steps were routine, 7 of 13 cities were still showing March data, and about 25 of 55 checked statements in the docs were wrong. The fix plan shipped in a fixed order: 26 written specs and 58+ merged changes from Nov 15 to 27.
+- **Seven scheduled pipelines** pull, score, check and submit their own work each week, replacing by-hand refreshes; 20 cities are refreshed weekly.
+- **149 merged changes and 694 commits** (as of Nov 27, 2026) since the repo started on Mar 9, 2026; 510 of those commits carry the agent co-author line.
+- **55 high-risk changes reviewed** by a second agent and logged as of Nov 27, 2026, 28 of them since Nov 15.
+- **I audited my own product** on Nov 16, 2026 and scored it 11 of 32 across 8 measures. The audit found that 9 of 13 human steps were routine, 7 of 13 cities were still showing March data, and about 25 of 55 checked statements in the docs were wrong. Around the audit, the fix plan shipped in a fixed order: 26 written specs and 58+ merged changes from Nov 15 to 27.
 
 ## What the checks caught
 

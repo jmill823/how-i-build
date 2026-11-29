@@ -17,11 +17,11 @@ The rule underneath it is one I call **Structural Mistrust: treat every output a
 - **Replay before release.** Tilt's scoring changes are replayed against real past pools before they go out: 10 pools, 59 pool-weeks, zero differences (Nov 24, 2026).
 - **Same output on any machine.** A clean cloud runner reproduced Deltascanner's Dallas output exactly: 11,083 records, 0 score differences, and a fault planted on purpose was caught (Nov 18, 2026).
 - **Pass bars set before the test runs.** On a fantasy-football pricing model, I froze the test with a hash, ran it 16 minutes later, and it came in at +0.997 against a +1.5 bar. It passed 3 of 4 conditions. I marked it a fail (Jun 27, 2026).
-- **Audit my own products.** On Nov 16, 2026 I scored both products on the same 8 measures: Deltascanner 11 of 32, Tilt 15 of 32. Deltascanner's fix plan then shipped in a fixed order: 58+ merged changes from Nov 15 to 27.
+- **Audit my own products.** On Nov 16, 2026 I scored both products on the same 8 measures: Deltascanner 11 of 32, Tilt 15 of 32. Around the audit, Deltascanner's fix plan shipped in a fixed order: 58+ merged changes from Nov 15 to 27.
 
 Each of these is in [receipts.md](./receipts.md) with its source.
 
-## What this doesn't prove yet
+## Not yet proven
 
 - **Outcomes.** Deltascanner logs 7,946 sales against the score each property had beforehand, across 4 cities, but almost all of them are still pending. Until enough close, there is no accuracy claim.
 - **Customers.** Deltascanner has pricing on its site; neither product has a paying customer on record. Tilt is free by decision.

@@ -10,7 +10,7 @@ I build production data products with AI agents doing the engineering and a revi
 
 **[Tilt](https://playtilt.io)** (from Nov 2023, when it started as Edge). A web app for private-group sports pools, live for the 2026 NFL season. Four hosts, 212 entries, about 200 weekly players, and 93–99% of entries picked every week for Weeks 1–10. → [products/tilt.md](./products/tilt.md)
 
-## How I build
+## How I build (as of Nov 27, 2026)
 
 - I write the spec. AI agents write the code. 642 merged changes across both products since March 2026.
 - A second agent reviews every high-risk change before I merge. 288 reviews logged, 43 of them failures it caught.
