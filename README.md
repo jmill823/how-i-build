@@ -37,6 +37,7 @@ Head of Product & Operations (COO) at Deepblocks, an AI real estate platform, Ma
 | [products/tilt.md](./products/tilt.md) | What Tilt is, how it's used, the model benchmark |
 | [receipts.md](./receipts.md) | Every check and catch cited here, dated, with its source |
 | [templates/](./templates/) | The spec and review-log formats I use |
+| [logs/review-log.md](./logs/review-log.md) | The reviewer's verdicts on changes to this repo |
 | [archive/](./archive/) | The September 2026 version of this repo, kept with its claims marked retired |
 
 [LinkedIn](https://www.linkedin.com/in/jeffrey-millett-productmanager1214/) · [GitHub](https://github.com/jmill823)
